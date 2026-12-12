@@ -1,0 +1,128 @@
+{
+  "batch_id": 6,
+  "start_num": 151,
+  "end_num": 180,
+  "vault_repo": "USA-Stocks-151-180-Historical-Data",
+  "companies": [
+    {
+      "symbol": "CMI",
+      "name": "Cummins"
+    },
+    {
+      "symbol": "CVS",
+      "name": "CVS Health"
+    },
+    {
+      "symbol": "DHR",
+      "name": "Danaher Corporation"
+    },
+    {
+      "symbol": "DRI",
+      "name": "Darden Restaurants"
+    },
+    {
+      "symbol": "DDOG",
+      "name": "Datadog"
+    },
+    {
+      "symbol": "DVA",
+      "name": "DaVita"
+    },
+    {
+      "symbol": "DECK",
+      "name": "Deckers Brands"
+    },
+    {
+      "symbol": "DE",
+      "name": "Deere & Company"
+    },
+    {
+      "symbol": "DELL",
+      "name": "Dell Technologies"
+    },
+    {
+      "symbol": "DAL",
+      "name": "Delta Air Lines"
+    },
+    {
+      "symbol": "DVN",
+      "name": "Devon Energy"
+    },
+    {
+      "symbol": "DXCM",
+      "name": "Dexcom"
+    },
+    {
+      "symbol": "FANG",
+      "name": "Diamondback Energy"
+    },
+    {
+      "symbol": "DLR",
+      "name": "Digital Realty"
+    },
+    {
+      "symbol": "DG",
+      "name": "Dollar General"
+    },
+    {
+      "symbol": "DLTR",
+      "name": "Dollar Tree"
+    },
+    {
+      "symbol": "D",
+      "name": "Dominion Energy"
+    },
+    {
+      "symbol": "DPZ",
+      "name": "Domino's"
+    },
+    {
+      "symbol": "DASH",
+      "name": "DoorDash"
+    },
+    {
+      "symbol": "DOV",
+      "name": "Dover Corporation"
+    },
+    {
+      "symbol": "DOW",
+      "name": "Dow Inc."
+    },
+    {
+      "symbol": "DHI",
+      "name": "D. R. Horton"
+    },
+    {
+      "symbol": "DTE",
+      "name": "DTE Energy"
+    },
+    {
+      "symbol": "DUK",
+      "name": "Duke Energy"
+    },
+    {
+      "symbol": "DD",
+      "name": "DuPont"
+    },
+    {
+      "symbol": "ETN",
+      "name": "Eaton Corporation"
+    },
+    {
+      "symbol": "EBAY",
+      "name": "eBay Inc."
+    },
+    {
+      "symbol": "ECHO",
+      "name": "EchoStar"
+    },
+    {
+      "symbol": "ECL",
+      "name": "Ecolab"
+    },
+    {
+      "symbol": "EIX",
+      "name": "Edison International"
+    }
+  ]
+}

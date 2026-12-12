@@ -1,0 +1,128 @@
+{
+  "batch_id": 5,
+  "start_num": 121,
+  "end_num": 150,
+  "vault_repo": "USA-Stocks-121-150-Historical-Data",
+  "companies": [
+    {
+      "symbol": "CHD",
+      "name": "Church & Dwight"
+    },
+    {
+      "symbol": "CIEN",
+      "name": "Ciena"
+    },
+    {
+      "symbol": "CI",
+      "name": "Cigna"
+    },
+    {
+      "symbol": "CINF",
+      "name": "Cincinnati Financial"
+    },
+    {
+      "symbol": "CTAS",
+      "name": "Cintas"
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco"
+    },
+    {
+      "symbol": "C",
+      "name": "Citigroup"
+    },
+    {
+      "symbol": "CFG",
+      "name": "Citizens Financial Group"
+    },
+    {
+      "symbol": "CLX",
+      "name": "Clorox"
+    },
+    {
+      "symbol": "CME",
+      "name": "CME Group"
+    },
+    {
+      "symbol": "CMS",
+      "name": "CMS Energy"
+    },
+    {
+      "symbol": "CTSH",
+      "name": "Cognizant"
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent Corp."
+    },
+    {
+      "symbol": "COIN",
+      "name": "Coinbase"
+    },
+    {
+      "symbol": "CL",
+      "name": "Colgate-Palmolive"
+    },
+    {
+      "symbol": "CMCSA",
+      "name": "Comcast"
+    },
+    {
+      "symbol": "FIX",
+      "name": "Comfort Systems USA"
+    },
+    {
+      "symbol": "COP",
+      "name": "ConocoPhillips"
+    },
+    {
+      "symbol": "ED",
+      "name": "Consolidated Edison"
+    },
+    {
+      "symbol": "STZ",
+      "name": "Constellation Brands"
+    },
+    {
+      "symbol": "CEG",
+      "name": "Constellation Energy"
+    },
+    {
+      "symbol": "COO",
+      "name": "Cooper Companies (The)"
+    },
+    {
+      "symbol": "CPRT",
+      "name": "Copart"
+    },
+    {
+      "symbol": "GLW",
+      "name": "Corning Inc."
+    },
+    {
+      "symbol": "CPAY",
+      "name": "Corpay"
+    },
+    {
+      "symbol": "CSGP",
+      "name": "CoStar Group"
+    },
+    {
+      "symbol": "CRH",
+      "name": "CRH plc"
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike"
+    },
+    {
+      "symbol": "CCI",
+      "name": "Crown Castle"
+    },
+    {
+      "symbol": "CSX",
+      "name": "CSX Corporation"
+    }
+  ]
+}

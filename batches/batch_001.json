@@ -1,0 +1,128 @@
+{
+  "batch_id": 1,
+  "start_num": 1,
+  "end_num": 30,
+  "vault_repo": "USA-Stocks-1-30-Historical-Data",
+  "companies": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc. - Common Stock"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation - Common Stock"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation - Common Stock"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc. - Common Stock"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc. - Class A Common Stock"
+    },
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet Inc. - Class C Capital Stock"
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc. - Class A Common Stock"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.  - Common Stock"
+    },
+    {
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway Inc. New Common Stock"
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc. - Common Stock"
+    },
+    {
+      "symbol": "JPM",
+      "name": "JP Morgan Chase & Co. Common Stock"
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart Inc. - Common Stock"
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly and Company Common Stock"
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc."
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Incorporated Common Stock"
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation Common Stock"
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation - Common Stock"
+    },
+    {
+      "symbol": "HD",
+      "name": "Home Depot, Inc. (The) Common Stock"
+    },
+    {
+      "symbol": "PG",
+      "name": "Procter & Gamble Company (The) Common Stock"
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson Common Stock"
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix, Inc. - Common Stock"
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group Incorporated Common Stock (DE)"
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil Holdings Corporation Common Stock"
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America Corporation Common Stock"
+    },
+    {
+      "symbol": "CRM",
+      "name": "Salesforce, Inc. Common Stock"
+    },
+    {
+      "symbol": "ABBV",
+      "name": "AbbVie Inc. Common Stock"
+    },
+    {
+      "symbol": "KO",
+      "name": "Coca-Cola Company (The) Common Stock"
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron Corporation Common Stock"
+    },
+    {
+      "symbol": "PEP",
+      "name": "PepsiCo, Inc. - Common Stock"
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc. - Common Stock"
+    }
+  ]
+}

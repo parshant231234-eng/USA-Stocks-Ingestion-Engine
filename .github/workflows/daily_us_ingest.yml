@@ -1,0 +1,97 @@
+name: USA Stocks Daily 1m Ingestion Engine
+
+on:
+  schedule:
+    # US Market closes 16:00 EST (21:00 UTC) / 16:00 EDT (20:00 UTC)
+    # Primary: 21:15 UTC Mon-Fri (16:15 EST / 17:15 EDT | 02:45 IST)
+    - cron: '15 21 * * 1-5'
+    # Backup 1: 22:15 UTC Mon-Fri (03:45 IST)
+    - cron: '15 22 * * 1-5'
+    # Backup 2: 23:15 UTC Mon-Fri (04:45 IST)
+    - cron: '15 23 * * 1-5'
+    # Backup 3: 00:15 UTC Tue-Sat (19:15 EST / 20:15 EDT Mon-Fri | 05:45 IST)
+    - cron: '15 0 * * 2-6'
+  workflow_dispatch:
+    inputs:
+      batches:
+        description: 'Batch range or list (e.g. "all", "1-9", or "1,2")'
+        required: false
+        default: 'all'
+
+concurrency:
+  group: usa-stocks-ingest-${{ github.event.inputs.batches || 'all' }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.discover.outputs.chunks }}
+      has_batches: ${{ steps.discover.outputs.has_batches }}
+    steps:
+      - name: Checkout Engine
+        uses: actions/checkout@v4
+
+      - name: Discover Active Private Vault Chunks
+        id: discover
+        env:
+          BATCH_FILTER: ${{ github.event.inputs.batches || 'all' }}
+        run: |
+          python3 - << 'PYEOF'
+          import glob, json, os, re
+
+          raw_filter = os.environ.get("BATCH_FILTER", "all").strip().lower()
+          files = sorted(glob.glob("batches/batch_*.json"))
+          all_ids = [int(re.search(r"batch_(\d+)\.json$", f).group(1)) for f in files]
+
+          if not raw_filter or raw_filter == "all":
+              selected = all_ids
+          else:
+              wanted = set()
+              for part in raw_filter.split(","):
+                  part = part.strip()
+                  if "-" in part:
+                      a, b = map(int, part.split("-"))
+                      wanted.update(range(a, b + 1))
+                  elif part.isdigit():
+                      wanted.add(int(part))
+              selected = [i for i in all_ids if i in wanted]
+
+          # Split into chunks of 3 batches (90 companies) per parallel runner
+          chunk_size = 3
+          chunks = [",".join(map(str, selected[i:i+chunk_size])) for i in range(0, len(selected), chunk_size)]
+          print(f"Selected {len(selected)} batches -> {len(chunks)} chunks: {chunks}")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"chunks={json.dumps(chunks)}\n")
+              out.write(f"has_batches={'true' if chunks else 'false'}\n")
+          PYEOF
+
+  ingest:
+    needs: plan
+    if: needs.plan.outputs.has_batches == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        chunk: ${{ fromJson(needs.plan.outputs.chunks) }}
+    steps:
+      - name: Checkout Public Engine
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: |
+          pip install --quiet yfinance pandas
+
+      - name: Run Ingestion Chunk (${{ matrix.chunk }})
+        env:
+          VAULT_PAT: ${{ secrets.VAULT_PAT }}
+        run: |
+          python3 -u engine_ingest.py --batches "${{ matrix.chunk }}"

@@ -1,0 +1,128 @@
+{
+  "batch_id": 7,
+  "start_num": 181,
+  "end_num": 210,
+  "vault_repo": "USA-Stocks-181-210-Historical-Data",
+  "companies": [
+    {
+      "symbol": "EW",
+      "name": "Edwards Lifesciences"
+    },
+    {
+      "symbol": "ELV",
+      "name": "Elevance Health"
+    },
+    {
+      "symbol": "EME",
+      "name": "Emcor"
+    },
+    {
+      "symbol": "EMR",
+      "name": "Emerson Electric"
+    },
+    {
+      "symbol": "ETR",
+      "name": "Entergy"
+    },
+    {
+      "symbol": "EOG",
+      "name": "EOG Resources"
+    },
+    {
+      "symbol": "EQT",
+      "name": "EQT Corporation"
+    },
+    {
+      "symbol": "EFX",
+      "name": "Equifax"
+    },
+    {
+      "symbol": "EQIX",
+      "name": "Equinix"
+    },
+    {
+      "symbol": "ERIE",
+      "name": "Erie Indemnity"
+    },
+    {
+      "symbol": "ESS",
+      "name": "Essex Property Trust"
+    },
+    {
+      "symbol": "EL",
+      "name": "Est\u00e9e Lauder Companies (The)"
+    },
+    {
+      "symbol": "EG",
+      "name": "Everest Group"
+    },
+    {
+      "symbol": "EVRG",
+      "name": "Evergy"
+    },
+    {
+      "symbol": "P",
+      "name": "Everpure"
+    },
+    {
+      "symbol": "ES",
+      "name": "Eversource Energy"
+    },
+    {
+      "symbol": "EXC",
+      "name": "Exelon"
+    },
+    {
+      "symbol": "EXE",
+      "name": "Expand Energy"
+    },
+    {
+      "symbol": "EXPE",
+      "name": "Expedia Group"
+    },
+    {
+      "symbol": "EXPD",
+      "name": "Expeditors International"
+    },
+    {
+      "symbol": "EXR",
+      "name": "Extra Space Storage"
+    },
+    {
+      "symbol": "FFIV",
+      "name": "F5, Inc."
+    },
+    {
+      "symbol": "FDS",
+      "name": "FactSet"
+    },
+    {
+      "symbol": "FICO",
+      "name": "Fair Isaac"
+    },
+    {
+      "symbol": "FAST",
+      "name": "Fastenal"
+    },
+    {
+      "symbol": "FRT",
+      "name": "Federal Realty Investment Trust"
+    },
+    {
+      "symbol": "FDX",
+      "name": "FedEx"
+    },
+    {
+      "symbol": "FDXF",
+      "name": "FedEx Freight"
+    },
+    {
+      "symbol": "FERG",
+      "name": "Ferguson Enterprises"
+    },
+    {
+      "symbol": "FIS",
+      "name": "Fidelity National Information Services"
+    }
+  ]
+}

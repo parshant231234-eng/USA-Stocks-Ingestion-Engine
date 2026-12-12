@@ -1,0 +1,128 @@
+{
+  "batch_id": 2,
+  "start_num": 31,
+  "end_num": 60,
+  "vault_repo": "USA-Stocks-31-60-Historical-Data",
+  "companies": [
+    {
+      "symbol": "MMM",
+      "name": "3M"
+    },
+    {
+      "symbol": "AOS",
+      "name": "A. O. Smith"
+    },
+    {
+      "symbol": "ABT",
+      "name": "Abbott Laboratories"
+    },
+    {
+      "symbol": "ACN",
+      "name": "Accenture"
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe Inc."
+    },
+    {
+      "symbol": "AFL",
+      "name": "Aflac"
+    },
+    {
+      "symbol": "A",
+      "name": "Agilent Technologies"
+    },
+    {
+      "symbol": "APD",
+      "name": "Air Products"
+    },
+    {
+      "symbol": "ABNB",
+      "name": "Airbnb"
+    },
+    {
+      "symbol": "AKAM",
+      "name": "Akamai Technologies"
+    },
+    {
+      "symbol": "ALB",
+      "name": "Albemarle Corporation"
+    },
+    {
+      "symbol": "ARE",
+      "name": "Alexandria Real Estate Equities"
+    },
+    {
+      "symbol": "ALGN",
+      "name": "Align Technology"
+    },
+    {
+      "symbol": "ALLE",
+      "name": "Allegion"
+    },
+    {
+      "symbol": "LNT",
+      "name": "Alliant Energy"
+    },
+    {
+      "symbol": "ALL",
+      "name": "Allstate"
+    },
+    {
+      "symbol": "MO",
+      "name": "Altria"
+    },
+    {
+      "symbol": "AMCR",
+      "name": "Amcor"
+    },
+    {
+      "symbol": "AEE",
+      "name": "Ameren"
+    },
+    {
+      "symbol": "AEP",
+      "name": "American Electric Power"
+    },
+    {
+      "symbol": "AXP",
+      "name": "American Express"
+    },
+    {
+      "symbol": "AIG",
+      "name": "American International Group"
+    },
+    {
+      "symbol": "AMT",
+      "name": "American Tower"
+    },
+    {
+      "symbol": "AWK",
+      "name": "American Water Works"
+    },
+    {
+      "symbol": "AMP",
+      "name": "Ameriprise Financial"
+    },
+    {
+      "symbol": "AME",
+      "name": "Ametek"
+    },
+    {
+      "symbol": "AMGN",
+      "name": "Amgen"
+    },
+    {
+      "symbol": "APH",
+      "name": "Amphenol"
+    },
+    {
+      "symbol": "ADI",
+      "name": "Analog Devices"
+    },
+    {
+      "symbol": "AON",
+      "name": "Aon plc"
+    }
+  ]
+}

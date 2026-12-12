@@ -1,0 +1,128 @@
+{
+  "batch_id": 8,
+  "start_num": 211,
+  "end_num": 240,
+  "vault_repo": "USA-Stocks-211-240-Historical-Data",
+  "companies": [
+    {
+      "symbol": "FITB",
+      "name": "Fifth Third Bancorp"
+    },
+    {
+      "symbol": "FSLR",
+      "name": "First Solar"
+    },
+    {
+      "symbol": "FE",
+      "name": "FirstEnergy"
+    },
+    {
+      "symbol": "FISV",
+      "name": "Fiserv"
+    },
+    {
+      "symbol": "FLEX",
+      "name": "Flex Ltd."
+    },
+    {
+      "symbol": "F",
+      "name": "Ford Motor Company"
+    },
+    {
+      "symbol": "FTNT",
+      "name": "Fortinet"
+    },
+    {
+      "symbol": "FTV",
+      "name": "Fortive"
+    },
+    {
+      "symbol": "FOXA",
+      "name": "Fox Corporation (Class A)"
+    },
+    {
+      "symbol": "FOX",
+      "name": "Fox Corporation (Class B)"
+    },
+    {
+      "symbol": "BEN",
+      "name": "Franklin Resources"
+    },
+    {
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan"
+    },
+    {
+      "symbol": "GRMN",
+      "name": "Garmin"
+    },
+    {
+      "symbol": "IT",
+      "name": "Gartner"
+    },
+    {
+      "symbol": "GE",
+      "name": "GE Aerospace"
+    },
+    {
+      "symbol": "GEHC",
+      "name": "GE HealthCare"
+    },
+    {
+      "symbol": "GEV",
+      "name": "GE Vernova"
+    },
+    {
+      "symbol": "GEN",
+      "name": "Gen Digital"
+    },
+    {
+      "symbol": "GNRC",
+      "name": "Generac"
+    },
+    {
+      "symbol": "GD",
+      "name": "General Dynamics"
+    },
+    {
+      "symbol": "GIS",
+      "name": "General Mills"
+    },
+    {
+      "symbol": "GM",
+      "name": "General Motors"
+    },
+    {
+      "symbol": "GPC",
+      "name": "Genuine Parts Company"
+    },
+    {
+      "symbol": "GILD",
+      "name": "Gilead Sciences"
+    },
+    {
+      "symbol": "GPN",
+      "name": "Global Payments"
+    },
+    {
+      "symbol": "GL",
+      "name": "Globe Life"
+    },
+    {
+      "symbol": "GDDY",
+      "name": "GoDaddy"
+    },
+    {
+      "symbol": "GS",
+      "name": "Goldman Sachs"
+    },
+    {
+      "symbol": "HAL",
+      "name": "Halliburton"
+    },
+    {
+      "symbol": "HIG",
+      "name": "Hartford (The)"
+    }
+  ]
+}

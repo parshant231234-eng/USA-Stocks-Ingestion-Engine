@@ -1,0 +1,128 @@
+{
+  "batch_id": 9,
+  "start_num": 241,
+  "end_num": 270,
+  "vault_repo": "USA-Stocks-241-270-Historical-Data",
+  "companies": [
+    {
+      "symbol": "HAS",
+      "name": "Hasbro"
+    },
+    {
+      "symbol": "HCA",
+      "name": "HCA Healthcare"
+    },
+    {
+      "symbol": "DOC",
+      "name": "Healthpeak Properties"
+    },
+    {
+      "symbol": "HSIC",
+      "name": "Henry Schein"
+    },
+    {
+      "symbol": "HSY",
+      "name": "Hershey Company (The)"
+    },
+    {
+      "symbol": "HPE",
+      "name": "Hewlett Packard Enterprise"
+    },
+    {
+      "symbol": "HLT",
+      "name": "Hilton Worldwide"
+    },
+    {
+      "symbol": "HONA",
+      "name": "Honeywell Aerospace"
+    },
+    {
+      "symbol": "HON",
+      "name": "Honeywell Technologies"
+    },
+    {
+      "symbol": "HRL",
+      "name": "Hormel Foods"
+    },
+    {
+      "symbol": "HST",
+      "name": "Host Hotels & Resorts"
+    },
+    {
+      "symbol": "HWM",
+      "name": "Howmet Aerospace"
+    },
+    {
+      "symbol": "HPQ",
+      "name": "HP Inc."
+    },
+    {
+      "symbol": "HUBB",
+      "name": "Hubbell Incorporated"
+    },
+    {
+      "symbol": "HUM",
+      "name": "Humana"
+    },
+    {
+      "symbol": "HBAN",
+      "name": "Huntington Bancshares"
+    },
+    {
+      "symbol": "HII",
+      "name": "Huntington Ingalls Industries"
+    },
+    {
+      "symbol": "IBM",
+      "name": "IBM"
+    },
+    {
+      "symbol": "IEX",
+      "name": "IDEX Corporation"
+    },
+    {
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories"
+    },
+    {
+      "symbol": "ITW",
+      "name": "Illinois Tool Works"
+    },
+    {
+      "symbol": "ILMN",
+      "name": "Illumina, Inc."
+    },
+    {
+      "symbol": "INCY",
+      "name": "Incyte"
+    },
+    {
+      "symbol": "IR",
+      "name": "Ingersoll Rand"
+    },
+    {
+      "symbol": "PODD",
+      "name": "Insulet Corporation"
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel"
+    },
+    {
+      "symbol": "IBKR",
+      "name": "Interactive Brokers"
+    },
+    {
+      "symbol": "ICE",
+      "name": "Intercontinental Exchange"
+    },
+    {
+      "symbol": "IFF",
+      "name": "International Flavors & Fragrances"
+    },
+    {
+      "symbol": "IP",
+      "name": "International Paper"
+    }
+  ]
+}
